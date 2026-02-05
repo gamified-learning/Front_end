@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission Quest | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> <span>LEARNPLAY</span></a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+                <a href="courses.html" class="nav-item active"><i class="fa-solid fa-book-open"></i> <span>My
+                        Missions</span></a>
+                <a href="study-lab.html" class="nav-item"><i class="fa-solid fa-microscope"></i> <span>Study
+                        Lab</span></a>
+                <a href="leaderboard.html" class="nav-item"><i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span></a>
+                <a href="rewards.html" class="nav-item"><i class="fa-solid fa-medal"></i> <span>Achievements</span></a>
+                <a href="profile.html" class="nav-item"><i class="fa-solid fa-user-gear"></i> <span>My
+                        Profile</span></a>
+            </nav>
+            <div class="user-preview">
+                <div class="avatar">{{initials}}</div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <header class="top-bar between">
+                <div>
+                    <h3 style="font-size: 1.6rem;">Quest: <span class="gradient-text">Linear Format Mastery</span></h3>
+                    <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 5px;">Question 4 of 10 • Mastery
+                        Training</p>
+                </div>
+                <div class="stat-chip"
+                    style="background: var(--danger-soft); color: var(--danger); border-color: var(--danger); font-family: 'JetBrains Mono', monospace; font-size: 1.1rem; padding: 0.8rem 1.5rem;">
+                    <i class="fa-solid fa-clock"></i> 08:45
+                </div>
+            </header>
+
+            <div class="prog-wrapper" style="margin: 0 0 3.5rem;">
+                <div class="prog-label"><span>Phase Progress</span><span>40%</span></div>
+                <div class="prog-bar">
+                    <div class="prog-fill" style="width: 40%;"></div>
+                </div>
+            </div>
+
+            <div style="max-width: 900px; margin: 0 auto;">
+                <div class="card" style="padding: 3.5rem; margin-bottom: 2.5rem; text-align: center;">
+                    <h2 style="margin-bottom: 3rem; font-size: 1.8rem; line-height: 1.4; color: var(--text-main);">
+                        "Which of the following represents the <span
+                            style="text-decoration: underline; text-underline-offset: 8px; font-weight: 800; color: var(--primary);">slope-intercept</span>
+                        form of a linear equation?"
+                    </h2>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <label class="btn btn-secondary"
+                            style="justify-content: center; padding: 1.8rem; cursor: pointer; border-radius: 20px; font-size: 1.2rem; font-family: monospace;">
+                            <input type="radio" name="quiz" style="display: none;">
+                            <span>Ax + By = C</span>
+                        </label>
+                        <label class="btn btn-secondary"
+                            style="justify-content: center; padding: 1.8rem; cursor: pointer; border-radius: 20px; border-color: var(--primary); background: var(--primary-soft); color: var(--primary); font-size: 1.2rem; font-family: monospace;">
+                            <input type="radio" name="quiz" style="display: none;" checked>
+                            <span>y = mx + b</span>
+                        </label>
+                        <label class="btn btn-secondary"
+                            style="justify-content: center; padding: 1.8rem; cursor: pointer; border-radius: 20px; font-size: 1.2rem; font-family: monospace;">
+                            <input type="radio" name="quiz" style="display: none;">
+                            <span>(y - y1) = m(x - x1)</span>
+                        </label>
+                        <label class="btn btn-secondary"
+                            style="justify-content: center; padding: 1.8rem; cursor: pointer; border-radius: 20px; font-size: 1.2rem; font-family: monospace;">
+                            <input type="radio" name="quiz" style="display: none;">
+                            <span>y = a(x - h)² + k</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="between">
+                    <button class="btn btn-secondary" style="padding: 1rem 2.5rem;"><i
+                            class="fa-solid fa-chevron-left"></i> Previous</button>
+                    <div style="display: flex; gap: 1rem;">
+                        <button class="btn btn-ghost"
+                            style="color: var(--accent); border-color: var(--accent); font-weight: 700;">Use Insight
+                            (-50 XP) <i class="fa-solid fa-wand-magic-sparkles"></i></button>
+                        <button class="btn btn-primary" style="padding: 1rem 3.5rem; font-size: 1.1rem;">Submit Answer
+                            <i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

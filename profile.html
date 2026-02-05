@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Explorer Profile | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> <span>LEARNPLAY</span></a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+                <a href="courses.html" class="nav-item"><i class="fa-solid fa-book-open"></i> <span>My
+                        Missions</span></a>
+                <a href="study-lab.html" class="nav-item"><i class="fa-solid fa-microscope"></i> <span>Study
+                        Lab</span></a>
+                <a href="leaderboard.html" class="nav-item"><i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span></a>
+                <a href="rewards.html" class="nav-item"><i class="fa-solid fa-medal"></i> <span>Achievements</span></a>
+                <a href="profile.html" class="nav-item active"><i class="fa-solid fa-user-gear"></i> <span>My
+                        Profile</span></a>
+            </nav>
+            <div class="user-preview">
+                <div class="avatar">{{initials}}</div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <header class="top-bar between">
+                <h2 style="font-size: 2rem;">Explorer <span class="gradient-text">Profile</span></h2>
+                <div class="stats-bar">
+                    <button class="btn btn-secondary" style="padding: 0.5rem 1.2rem; font-size: 0.85rem;">Edit Profile
+                        <i class="fa-solid fa-pen-to-square"></i></button>
+                </div>
+            </header>
+
+            <div class="grid-3" style="grid-template-columns: 1fr 2fr; gap: 3rem;">
+                <!-- Profile Card -->
+                <div class="card" style="text-align: center; height: fit-content; padding: 3rem 2rem;">
+                    <div class="avatar"
+                        style="width: 120px; height: 120px; margin: 0 auto 2rem; font-size: 3.5rem; background: var(--primary-soft); color: var(--primary); border-radius: 32px; border: 4px solid white; box-shadow: var(--shadow-md);">
+                        {{initials}}</div>
+                    <h3 style="font-size: 1.5rem;">{{name}}</h3>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2.5rem; font-weight: 500;">
+                        Joined {{join_date}} • {{tier}}</p>
+
+                    <div
+                        style="text-align: left; background: var(--bg-main); padding: 1.8rem; border-radius: 20px; border: 1px solid var(--border);">
+                        <div class="between" style="margin-bottom: 1.2rem;">
+                            <span style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600;">Total XP</span>
+                            <span style="font-weight: 800; color: var(--primary);">{{xp}}</span>
+                        </div>
+                        <div class="between" style="margin-bottom: 1.2rem;">
+                            <span style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600;">Missions
+                                Done</span>
+                            <span style="font-weight: 800;">{{missions_done}}</span>
+                        </div>
+                        <div class="between">
+                            <span style="font-size: 0.9rem; color: var(--text-muted); font-weight: 600;">Accuracy</span>
+                            <span style="font-weight: 800; color: var(--success);">{{accuracy}}</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis -->
+                <div>
+                    <div class="card" style="margin-bottom: 2.5rem;">
+                        <h3 style="margin-bottom: 2rem;">Activity Intensity</h3>
+                        <div
+                            style="height: 220px; display: flex; align-items: flex-end; gap: 1.2rem; padding: 2rem 1rem 0; border-bottom: 2px solid var(--border);">
+                            <div
+                                style="flex: 1; background: var(--primary-soft); height: 40%; border-radius: 12px 12px 0 0; position: relative;">
+                                <span
+                                    style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); font-weight: 700;">Mon</span>
+                            </div>
+                            <div
+                                style="flex: 1; background: var(--primary); height: 85%; border-radius: 12px 12px 0 0; position: relative;">
+                                <span
+                                    style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); font-weight: 700;">Tue</span>
+                            </div>
+                            <div
+                                style="flex: 1; background: var(--secondary); height: 65%; border-radius: 12px 12px 0 0; position: relative;">
+                                <span
+                                    style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); font-weight: 700;">Wed</span>
+                            </div>
+                            <div
+                                style="flex: 1; background: var(--accent); height: 95%; border-radius: 12px 12px 0 0; position: relative;">
+                                <span
+                                    style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); font-weight: 700;">Thu</span>
+                            </div>
+                            <div
+                                style="flex: 1; background: var(--primary); height: 75%; border-radius: 12px 12px 0 0; position: relative;">
+                                <span
+                                    style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-size: 0.75rem; color: var(--text-muted); font-weight: 700;">Fri</span>
+                            </div>
+                        </div>
+                        <p
+                            style="margin-top: 1.5rem; font-size: 0.9rem; color: var(--text-muted); text-align: center; font-weight: 500;">
+                            Learning hours recorded over the last 5 active cycles.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="margin-bottom: 1.5rem;">Recent Credentials</h3>
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div class="stat-box" style="margin: 0; padding: 1.5rem; background: var(--bg-main);">
+                                <div class="avatar"
+                                    style="width: 50px; height: 50px; background: var(--accent); color: white;"><i
+                                        class="fa-solid fa-award"></i></div>
+                                <div>
+                                    <h4 style="font-size: 1rem;">Algebra II Mastery</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-muted);">Mastered on Feb 3, 2026</p>
+                                </div>
+                            </div>
+                            <div class="stat-box" style="margin: 0; padding: 1.5rem; background: var(--bg-main);">
+                                <div class="avatar"
+                                    style="width: 50px; height: 50px; background: var(--primary); color: white;"><i
+                                        class="fa-solid fa-code"></i></div>
+                                <div>
+                                    <h4 style="font-size: 1rem;">Web Warrior Intro</h4>
+                                    <p style="font-size: 0.85rem; color: var(--text-muted);">Mastered on Jan 30, 2026
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

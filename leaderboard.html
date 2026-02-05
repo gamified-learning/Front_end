@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Rankings | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> <span>LEARNPLAY</span></a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+                <a href="courses.html" class="nav-item"><i class="fa-solid fa-book-open"></i> <span>My
+                        Missions</span></a>
+                <a href="study-lab.html" class="nav-item"><i class="fa-solid fa-microscope"></i> <span>Study
+                        Lab</span></a>
+                <a href="leaderboard.html" class="nav-item active"><i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span></a>
+                <a href="rewards.html" class="nav-item"><i class="fa-solid fa-medal"></i> <span>Achievements</span></a>
+                <a href="profile.html" class="nav-item"><i class="fa-solid fa-user-gear"></i> <span>My
+                        Profile</span></a>
+            </nav>
+            <div class="user-preview">
+                <div class="avatar">{{initials}}</div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <header class="top-bar between">
+                <h2 style="font-size: 2rem;">Global <span class="gradient-text">Hall of Fame</span></h2>
+                <div class="stats-bar">
+                    <div class="stat-chip"><i class="fa-solid fa-users" style="color: var(--primary);"></i> 15,240 Total
+                        Players</div>
+                </div>
+            </header>
+
+            <div class="grid-3" style="margin-bottom: 4rem; align-items: flex-end;">
+                <!-- Rank 2 -->
+                <div class="card"
+                    style="text-align: center; height: 320px; display: flex; flex-direction: column; justify-content: center; background: var(--bg-main); border: none;">
+                    <div class="avatar"
+                        style="width: 80px; height: 80px; margin: 0 auto 1.5rem; font-size: 2rem; background: white; border: 4px solid var(--border);">
+                        {{rank_2_initial}}</div>
+                    <h4>{{rank_2_name}}</h4>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; font-weight: 600;">#2 • {{rank_2_xp}} XP</p>
+                </div>
+                <!-- Rank 1 -->
+                <div class="card"
+                    style="text-align: center; height: 400px; display: flex; flex-direction: column; justify-content: center; border: 2px solid var(--accent); background: var(--accent-soft);">
+                    <i class="fa-solid fa-crown"
+                        style="color: var(--accent); font-size: 2.5rem; margin-bottom: 1.5rem;"></i>
+                    <div class="avatar"
+                        style="width: 100px; height: 100px; margin: 0 auto 1.5rem; font-size: 2.5rem; background: white; border: 4px solid var(--accent);">
+                        {{rank_1_initial}}</div>
+                    <h4 style="font-size: 1.25rem;">{{rank_1_name}}</h4>
+                    <p style="color: var(--accent); font-weight: 800; font-size: 1.1rem;">Winner • {{rank_1_xp}} XP</p>
+                </div>
+                <!-- Rank 3 -->
+                <div class="card"
+                    style="text-align: center; height: 280px; display: flex; flex-direction: column; justify-content: center; background: var(--bg-main); border: none;">
+                    <div class="avatar"
+                        style="width: 70px; height: 70px; margin: 0 auto 1.5rem; font-size: 1.8rem; background: white; border: 4px solid #d1a684;">
+                        {{rank_3_initial}}</div>
+                    <h4>{{rank_3_name}}</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; font-weight: 600;">#3 • {{rank_3_xp}} XP</p>
+                </div>
+            </div>
+
+            <div class="card" style="padding: 0; overflow: hidden;">
+                <table class="list-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Explorer Name</th>
+                            <th>Badges Unlocked</th>
+                            <th>Total XP</th>
+                            <th>Current Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 800; color: var(--primary);">#4</td>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div class="avatar"
+                                        style="width: 36px; height: 36px; font-size: 0.85rem; background: var(--secondary-soft); color: var(--secondary);">
+                                        D</div>
+                                    <span style="font-weight: 600;">David Miller</span>
+                                </div>
+                            </td>
+                            <td><span style="color: var(--accent); font-weight: 700;"><i class="fa-solid fa-medal"></i>
+                                    42</span></td>
+                            <td style="font-weight: 700;">64,120</td>
+                            <td><span
+                                    style="background: var(--primary-soft); color: var(--primary); padding: 5px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 700;">Level
+                                    45</span></td>
+                        </tr>
+                        <tr style="background: var(--primary-soft);">
+                            <td style="font-weight: 800; color: var(--primary);">#424</td>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div class="avatar"
+                                        style="width: 36px; height: 36px; font-size: 0.85rem; background: white; border: 1px solid var(--primary);">
+                                        {{initials}}</div>
+                                    <span style="font-weight: 800; color: var(--primary);">{{name}} (You)</span>
+                                </div>
+                            </td>
+                            <td><span style="color: var(--accent); font-weight: 700;"><i class="fa-solid fa-medal"></i>
+                                    18</span></td>
+                            <td style="font-weight: 800; color: var(--primary);">{{xp}}</td>
+                            <td><span
+                                    style="background: var(--primary); color: white; padding: 5px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 700;">Level
+                                    {{level}}</span></td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 800; color: var(--text-muted);">#425</td>
+                            <td>
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div class="avatar"
+                                        style="width: 36px; height: 36px; font-size: 0.85rem; background: var(--success-soft); color: var(--success);">
+                                        EK</div>
+                                    <span style="font-weight: 600;">Elena Kostic</span>
+                                </div>
+                            </td>
+                            <td><span style="color: var(--accent); font-weight: 700;"><i class="fa-solid fa-medal"></i>
+                                    14</span></td>
+                            <td style="font-weight: 700;">14,100</td>
+                            <td><span
+                                    style="background: var(--primary-soft); color: var(--primary); padding: 5px 12px; border-radius: 50px; font-size: 0.8rem; font-weight: 700;">Level
+                                    14</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>

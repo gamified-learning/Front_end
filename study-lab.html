@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Lab | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> <span>LEARNPLAY</span></a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+                <a href="courses.html" class="nav-item"><i class="fa-solid fa-book-open"></i> <span>My
+                        Missions</span></a>
+                <a href="study-lab.html" class="nav-item active"><i class="fa-solid fa-microscope"></i> <span>Study
+                        Lab</span></a>
+                <a href="leaderboard.html" class="nav-item"><i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span></a>
+                <a href="rewards.html" class="nav-item"><i class="fa-solid fa-medal"></i> <span>Achievements</span></a>
+                <a href="profile.html" class="nav-item"><i class="fa-solid fa-user-gear"></i> <span>My
+                        Profile</span></a>
+            </nav>
+            <div class="user-preview">
+                <div class="avatar">{{initials}}</div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <header class="top-bar between">
+                <h2 style="font-size: 2rem;">Research <span class="gradient-text">Study Lab</span></h2>
+                <div class="stats-bar">
+                    <div class="stat-chip"><i class="fa-solid fa-brain" style="color: var(--primary);"></i> AI Credits:
+                        {{credits}}</div>
+                </div>
+            </header>
+
+            <div class="grid-2" style="grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start;">
+                <!-- Left Column: Upload & Resource Library -->
+                <section>
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.3rem;">Upload Knowledge Base</h3>
+                    <div class="upload-zone">
+                        <i class="fa-solid fa-cloud-arrow-up"
+                            style="font-size: 3.5rem; color: var(--primary); margin-bottom: 1.5rem; display: block;"></i>
+                        <h4 style="margin-bottom: 0.5rem;">Drop your notes here</h4>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Supports PDF, Images, and Text Files
+                            (Max 20MB)</p>
+                        <button class="btn btn-secondary" style="margin-top: 2rem; padding: 0.8rem 1.5rem;">Browse
+                            Files</button>
+                    </div>
+
+                    <h3 style="margin: 3rem 0 1.5rem; font-size: 1.3rem;">My Uploaded Resources</h3>
+                    <div class="card" style="padding: 1rem;">
+                        <div class="stat-box"
+                            style="margin: 0; background: var(--bg-main); border: 1px solid var(--border);">
+                            <div class="avatar" style="background: var(--primary-soft); color: var(--primary);"><i
+                                    class="fa-solid fa-file-pdf"></i></div>
+                            <div style="flex:1;">
+                                <h4 style="font-size: 0.95rem;">Algebra_Lecture_Notes.pdf</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-muted);">Uploaded 2 days ago</p>
+                            </div>
+                            <i class="fa-solid fa-ellipsis-vertical"
+                                style="color: var(--text-muted); cursor: pointer;"></i>
+                        </div>
+                        <div class="stat-box"
+                            style="margin: 1rem 0 0; background: var(--bg-main); border: 1px solid var(--border);">
+                            <div class="avatar" style="background: var(--secondary-soft); color: var(--secondary);"><i
+                                    class="fa-solid fa-image"></i></div>
+                            <div style="flex:1;">
+                                <h4 style="font-size: 0.95rem;">Graph_Linear_Function.jpg</h4>
+                                <p style="font-size: 0.8rem; color: var(--text-muted);">Uploaded yesterday</p>
+                            </div>
+                            <i class="fa-solid fa-ellipsis-vertical"
+                                style="color: var(--text-muted); cursor: pointer;"></i>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Right Column: AI Assistant & Summaries -->
+                <section>
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.3rem;">AI Study Assistant</h3>
+                    <div class="card" style="padding: 1.5rem;">
+                        <div class="chat-container" id="chat-messages">
+                            <div class="message ai">
+                                👋 Hello {{name}}! I've analyzed your Algebra notes. Would you like a **summary** of the
+                                principal concepts or a **knowledge quiz**?
+                            </div>
+                            <div class="message user">
+                                Can you give me a summary of Slope-Intercept Form?
+                            </div>
+                            <div class="message ai">
+                                Certainly! Here is a summary of the topic based on your notes:
+                                <div class="summary-card">
+                                    <h4 style="color: var(--secondary); margin-bottom: 0.5rem;"><i
+                                            class="fa-solid fa-bolt"></i> Quick Summary</h4>
+                                    <p style="font-size: 0.9rem; margin-bottom: 0.8rem;">The Slope-Intercept Form is
+                                        defined as **y = mx + b**.</p>
+                                    <ul style="font-size: 0.85rem; display: flex; flex-direction: column; gap: 5px;">
+                                        <li>• **m** represents the slope (steepness).</li>
+                                        <li>• **b** represents the y-intercept (starting point).</li>
+                                        <li>• It is the most common way to represent linear functions.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="message user">
+                                How do I find 'b' if I have a point and 'm'?
+                            </div>
+                        </div>
+
+                        <div class="chat-input-area">
+                            <input type="text" id="chat-input" placeholder="Ask anything about your notes...">
+                            <button id="send-btn" class="btn btn-primary"
+                                style="padding: 0; width: 50px; height: 50px; justify-content: center;">
+                                <i class="fa-solid fa-paper-plane" style="margin: 0;"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chatMessages = document.getElementById('chat-messages');
+            const chatInput = document.getElementById('chat-input');
+            const sendBtn = document.getElementById('send-btn');
+
+            function scrollToBottom() {
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function addMessage(text, type) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${type}`;
+                messageDiv.textContent = text;
+                chatMessages.appendChild(messageDiv);
+                scrollToBottom();
+                return messageDiv;
+            }
+
+            function handleSend() {
+                const text = chatInput.value.trim();
+                if (!text) return;
+
+                // Add User Message
+                addMessage(text, 'user');
+                chatInput.value = '';
+
+                // Simulate AI Response
+                setTimeout(() => {
+                    const aiMessage = addMessage('Searching your notes... 🔍', 'ai');
+
+                    setTimeout(() => {
+                        aiMessage.textContent = ''; // Clear searching text
+                        aiMessage.innerHTML = `Based on your Algebra notes, "${text}" is an excellent question! ` +
+                            `I've found relevant sections regarding linear equations and functions. ` +
+                            `Would you like me to explain this specifically or provide an example? 💡`;
+                        scrollToBottom();
+                    }, 1000);
+                }, 500);
+            }
+
+            sendBtn.addEventListener('click', handleSend);
+            chatInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') handleSend();
+            });
+
+            // Initial scroll to bottom to show latest demo messages
+            scrollToBottom();
+        });
+    </script>
+</body>
+
+</html>

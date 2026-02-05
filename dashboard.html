@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>LEARNPLAY</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="courses.html" class="nav-item">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>My Missions</span>
+                </a>
+                <a href="study-lab.html" class="nav-item">
+                    <i class="fa-solid fa-microscope"></i>
+                    <span>Study Lab</span>
+                </a>
+                <a href="leaderboard.html" class="nav-item">
+                    <i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span>
+                </a>
+                <a href="rewards.html" class="nav-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>Achievements</span>
+                </a>
+                <a href="profile.html" class="nav-item">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <span>My Profile</span>
+                </a>
+                <div style="height: 1px; background: var(--border); margin: 1.5rem 0;"></div>
+                <a href="teacher.html" class="nav-item">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <span>Teacher Hub</span>
+                </a>
+            </nav>
+
+            <div class="user-preview">
+                <div class="avatar">
+                    {{initials}}
+                </div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <header class="top-bar between">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass" style="color: var(--text-muted);"></i>
+                    <input type="text" placeholder="Find your next mission...">
+                </div>
+                <div class="stats-bar">
+                    <div class="stat-chip">
+                        <i class="fa-solid fa-fire" style="color: var(--secondary);"></i>
+                        <span>12 Day Streak</span>
+                    </div>
+                    <div class="stat-chip">
+                        <i class="fa-solid fa-star" style="color: var(--primary);"></i>
+                        <span style="font-weight: 700;">{{xp}} XP</span>
+                    </div>
+                    <div class="avatar"
+                        style="width: 40px; height: 40px; cursor: pointer; border: 1px solid var(--border); background: white;">
+                        <i class="fa-solid fa-bell" style="font-size: 0.9rem; color: var(--text-muted);"></i>
+                    </div>
+                </div>
+            </header>
+
+            <section class="dashboard-content">
+                <div class="between" style="margin-bottom: 2.5rem;">
+                    <div>
+                        <h2 style="font-size: 2rem;">Hey there, <span class="gradient-text">{{name}}!</span> 👋</h2>
+                        <p style="color: var(--text-muted); font-weight: 500;">Ready to continue your journey? You're
+                            doing great.</p>
+                    </div>
+                    <a href="quiz.html" class="btn btn-primary">Start Daily Challenge</a>
+                </div>
+
+                <div class="grid-3" style="margin-bottom: 3.5rem;">
+                    <!-- Level Stats -->
+                    <div class="card">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Current Level: {{level}}</h3>
+                        <div class="prog-wrapper" style="margin: 1.5rem 0;">
+                            <div class="prog-label">
+                                <span style="color: var(--primary);">Warrior Rank</span>
+                                <span>85% completed</span>
+                            </div>
+                            <div class="prog-bar">
+                                <div class="prog-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">You're almost at Level {{next_level}}!
+                            Keep it up.
+                        </p>
+                    </div>
+
+                    <!-- Daily Quests -->
+                    <div class="card">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 1rem;">Daily Goals</h3>
+                        <ul style="margin-top: 1rem;">
+                            <li class="between" style="margin-bottom: 1rem; font-size: 0.95rem;">
+                                <span style="color: var(--text-muted); text-decoration: line-through;">Solve 5 Algebra
+                                    problems</span>
+                                <i class="fa-solid fa-circle-check"
+                                    style="color: var(--success); font-size: 1.1rem;"></i>
+                            </li>
+                            <li class="between" style="margin-bottom: 1rem; font-size: 0.95rem;">
+                                <span>Complete Physics Intro</span>
+                                <span
+                                    style="background: var(--primary-soft); color: var(--primary); padding: 4px 10px; border-radius: 50px; font-size: 0.75rem; font-weight: 700;">Ongoing</span>
+                            </li>
+                            <li class="between" style="font-size: 0.95rem;">
+                                <span>Practice Code Logic</span>
+                                <span style="color: var(--text-muted); font-size: 0.75rem; font-weight: 600;">Not
+                                    started</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Rank Stats -->
+                    <div class="card" style="display: flex; flex-direction: column; justify-content: center;">
+                        <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Global Rank: #424</h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.5rem;">You are in the
+                            top 5% of explorers!</p>
+                        <div style="display: flex; gap: 12px;">
+                            <div class="badge-item unlocked" style="padding: 0;">
+                                <div class="badge-icon"
+                                    style="width: 48px; height: 48px; font-size: 1.1rem; margin: 0;"><i
+                                        class="fa-solid fa-crown"></i></div>
+                            </div>
+                            <div class="badge-item unlocked" style="padding: 0;">
+                                <div class="badge-icon"
+                                    style="width: 48px; height: 48px; font-size: 1.1rem; margin: 0;"><i
+                                        class="fa-solid fa-shield"></i></div>
+                            </div>
+                            <div class="badge-item" style="padding: 0;">
+                                <div class="badge-icon"
+                                    style="width: 48px; height: 48px; font-size: 1.1rem; margin: 0; background: var(--bg-main);">
+                                    <i class="fa-solid fa-rocket" style="opacity: 0.2;"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Missions -->
+                <h3 style="margin-bottom: 1.5rem; font-size: 1.4rem;">On Your Radar</h3>
+                <div class="grid-2">
+                    <div class="mission-card">
+                        <div>
+                            <span
+                                style="font-size: 0.7rem; font-weight: 800; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em;">Active
+                                Quest</span>
+                            <h4 style="font-size: 1.1rem; margin-top: 4px;">Mastering Algebra II</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Mission 4 of 12 • 450 XP for next
+                                level</p>
+                        </div>
+                        <a href="course.html" class="btn btn-primary"
+                            style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">Continue</a>
+                    </div>
+                    <div class="mission-card">
+                        <div>
+                            <span
+                                style="font-size: 0.7rem; font-weight: 800; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.05em;">New
+                                Opportunity</span>
+                            <h4 style="font-size: 1.1rem; margin-top: 4px;">Intro to UX Design</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-muted);">Level 1 Skills • Possible 1,200 XP
+                            </p>
+                        </div>
+                        <a href="course.html" class="btn btn-ghost"
+                            style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">Get Started</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+
+</html>

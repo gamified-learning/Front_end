@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Content | LEARNPLAY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-gamepad"></i> <span>LEARNPLAY</span></a>
+            <nav class="nav-menu">
+                <a href="dashboard.html" class="nav-item"><i class="fa-solid fa-house"></i> <span>Dashboard</span></a>
+                <a href="courses.html" class="nav-item active"><i class="fa-solid fa-book-open"></i> <span>My
+                        Missions</span></a>
+                <a href="study-lab.html" class="nav-item"><i class="fa-solid fa-microscope"></i> <span>Study
+                        Lab</span></a>
+                <a href="leaderboard.html" class="nav-item"><i class="fa-solid fa-ranking-star"></i>
+                    <span>Leaderboard</span></a>
+                <a href="rewards.html" class="nav-item"><i class="fa-solid fa-medal"></i> <span>Achievements</span></a>
+                <a href="profile.html" class="nav-item"><i class="fa-solid fa-user-gear"></i> <span>My
+                        Profile</span></a>
+            </nav>
+            <div class="user-preview">
+                <div class="avatar">{{initials}}</div>
+                <div class="u-info">
+                    <p class="u-name" style="font-weight: 700; font-size: 0.9rem;">{{name}}</p>
+                    <p class="u-name" style="color: var(--text-muted); font-size: 0.75rem;">{{rank}}</p>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area" style="display: grid; grid-template-columns: 1fr 380px; gap: 3rem;">
+            <section>
+                <header class="top-bar">
+                    <a href="courses.html"
+                        style="color: var(--primary); font-size: 0.9rem; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; margin-bottom: 1.5rem;">
+                        <i class="fa-solid fa-arrow-left"></i> Back to Mission Library
+                    </a>
+                    <h3>Algebra II: <span class="gradient-text">Linear Equation Systems</span></h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.95rem;">Mission 4 • Advanced
+                        Skills Tier</p>
+                </header>
+
+                <!-- Video Replacement Box -->
+                <div class="card"
+                    style="padding: 0; overflow: hidden; height: 480px; background: #e2e8f0; position: relative; display: flex; align-items: center; justify-content: center; margin-bottom: 2.5rem; border: none; border-radius: 24px;">
+                    <div style="text-align: center; color: var(--text-main);">
+                        <i class="fa-solid fa-circle-play"
+                            style="font-size: 6rem; color: var(--primary); cursor: pointer; opacity: 0.9; transition: 0.3s;"
+                            onmouseover="this.style.transform='scale(1.1)'"
+                            onmouseout="this.style.transform='scale(1)'"></i>
+                        <h4 style="margin-top: 1.5rem;">Mission Briefing #4</h4>
+                        <p style="color: var(--text-muted);">Mastering the Slope-Intercept Form</p>
+                    </div>
+                </div>
+
+                <div class="card" style="line-height: 1.8;">
+                    <h4 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Mission Intelligence</h4>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-main);">
+                        Linear equations are the backbone of engineering and architecture. Today, we're diving into the
+                        <strong style="color: var(--primary);">slope-intercept form (y = mx + b)</strong>. Understanding
+                        this will unlock your ability to predict trends and calculate growth rates—essential knowledge
+                        for any high-level warrior.
+                    </p>
+                    <div
+                        style="background: var(--accent-soft); padding: 1.8rem; border-radius: 16px; border-left: 6px solid var(--accent);">
+                        <h5 style="color: var(--accent); margin-bottom: 0.5rem; font-weight: 800;"><i
+                                class="fa-solid fa-lightbulb"></i> PROPHET'S ADVICE</h5>
+                        <p style="font-size: 0.9rem; color: var(--text-main); font-weight: 500;">Think of the slope (m)
+                            as your acceleration in a ground mission. The y-intercept (b) is your starting elevation.
+                            Simple but powerful.</p>
+                    </div>
+                </div>
+            </section>
+
+            <aside>
+                <div class="card" style="margin-top: 5.5rem;">
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.3rem;">Project Summary</h3>
+                    <div class="prog-wrapper" style="margin-top: 0;">
+                        <div class="prog-label"><span>Current Progress</span><span>33%</span></div>
+                        <div class="prog-bar">
+                            <div class="prog-fill" style="width: 33%;"></div>
+                        </div>
+                    </div>
+
+                    <h4
+                        style="font-size: 0.9rem; margin-bottom: 1.2rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);">
+                        Mission Tasks</h4>
+                    <ul class="nav-menu" style="gap: 0.8rem;">
+                        <li class="nav-item" style="background: var(--success-soft); color: var(--success);">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <span style="font-size: 0.9rem; font-weight: 600;">The Intercept Mystery</span>
+                        </li>
+                        <li class="nav-item active">
+                            <i class="fa-solid fa-circle-play" style="color: var(--primary);"></i>
+                            <span style="font-size: 0.9rem; font-weight: 700;">Slope Mastery Training</span>
+                        </li>
+                        <li class="nav-item">
+                            <i class="fa-solid fa-lock" style="font-size: 0.8rem;"></i>
+                            <span style="font-size: 0.90rem;">The Graphing Quest</span>
+                        </li>
+                        <li class="nav-item">
+                            <i class="fa-solid fa-lock" style="font-size: 0.8rem;"></i>
+                            <span style="font-size: 0.90rem;">Final Boss Confrontation</span>
+                        </li>
+                    </ul>
+                    <a href="quiz.html" class="btn btn-primary"
+                        style="width: 100%; justify-content: center; margin-top: 2rem; padding: 1.2rem;">Begin Next
+                        Phase <i class="fa-solid fa-bolt"></i></a>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+</body>
+
+</html>
